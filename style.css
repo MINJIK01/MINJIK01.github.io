@@ -386,9 +386,7 @@ h2 {
   font-size: 24px;
   margin-bottom: 14px;
   display: block;
-  transition: transform 0.3s;
 }
-.proj-card:hover .proj-emoji { transform: scale(1.2) rotate(-8deg); }
 .proj-title {
   font-size: 14px;
   font-weight: 500;
